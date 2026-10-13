@@ -20,6 +20,7 @@ hidden flags using targeted `find` and `grep` searches.
     turned up a flag hidden behind a deliberately nested,
     one-letter-per-folder path.
 
+![Terminal walkthrough showing user creation and flag search](screenshots/System-flag-search.png)
 
 ## SOC relevance
 
