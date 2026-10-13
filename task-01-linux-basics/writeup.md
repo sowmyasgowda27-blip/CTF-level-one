@@ -20,6 +20,7 @@ hidden flags using targeted `find` and `grep` searches.
     turned up a flag hidden behind a deliberately nested,
     one-letter-per-folder path.
 
+![Terminal walkthrough: sudo useradd denied, sudo -l showing adduser is permitted, soclab user created with CTF folder and file, and locating find_flag.txt](System-flag-search.png)
 
 ## SOC relevance
 
