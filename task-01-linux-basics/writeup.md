@@ -19,7 +19,6 @@ hidden flags using targeted `find` and `grep` searches.
   - One by searching file **names** with `find -iname *.txt`, which
     turned up a flag hidden behind a deliberately nested,
     one-letter-per-folder path.
-    <img width="473" height="271" alt="image" src="https://github.com/user-attachments/assets/b226e16f-1790-4cc1-b249-714d2c13ea65" />
 
 
 ## SOC relevance
