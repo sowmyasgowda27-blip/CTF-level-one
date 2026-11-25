@@ -77,7 +77,7 @@ gobuster dir -u http://TARGET_IP -w /usr/share/wordlists/dirb/common.txt -x html
 
 **Results (status `200`/`301` = exists):**
 
-![Gobuster scan results](Webpage-flags/screenshots/gobuster-scan.png)
+![Gobuster scan results](screenshots/gobuster-scan.png)
 
 **What gobuster actually is:** a directory/file brute-forcing tool. Instead of guessing page names one at a time, it automatically tries thousands of common names in seconds and reports which ones exist.
 
@@ -99,7 +99,7 @@ gobuster dir -u http://TARGET_IP -w /usr/share/wordlists/dirb/common.txt -x html
 
 All 8 flags found and submitted.
 
-![All flags correct](Webpage-flags/screenshots/web-flags.png)
+![All flags correct](screenshots/web-flags.png)
 
 ---
 
