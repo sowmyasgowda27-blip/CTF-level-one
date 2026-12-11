@@ -60,7 +60,7 @@
 
 ---
 
-## Flags 5–8 - Directory Brute-Force with Gobuster
+## Flags 5–8 - Directory Brute-Force scan with Gobuster
 
 **Command:**
 
@@ -70,10 +70,10 @@ gobuster dir -u http://TARGET_IP -w /usr/share/wordlists/dirb/common.txt -x html
 
 **What each part does:**
 
-- `gobuster dir` - runs gobuster in directory/file brute-force mode.
-- `-u http://TARGET_IP` - the website to scan.
-- `-w /usr/share/wordlists/dirb/common.txt` - a wordlist of common file and folder names; gobuster requests each one against the server to see if it exists.
-- `-x html,txt,php` - also tries each wordlist entry with these file extensions, so it tests `hide.html`, `hide.txt`, `hide.php`, etc., not just `hide`.
+- `gobuster dir` - runs gobuster in directory/file brute-force mode(dirbusting).
+- `-u http://TARGET_IP` - the website to scan, -u (URL).
+- `-w /usr/share/wordlists/dirb/common.txt` - a wordlist of common file and folder names; gobuster requests each one against the server to see if it exists, -w (Wordlist).
+- `-x html,txt,php` - also tries each wordlist entry with these file extensions, so it tests `hide.html`, `hide.txt`, `hide.php`, etc., not just `hide`...-x (file extensions).
 
 **Results (status `200`/`301` = exists):**
 
@@ -87,7 +87,7 @@ gobuster dir -u http://TARGET_IP -w /usr/share/wordlists/dirb/common.txt -x html
 
 - **Flag 5 - `/hide.html`:** an unlinked page, found only through the scan.
 - **Flags 6 & 7 - `/flag`:** a status `301` means this is a **directory**, not a file (it redirects into `/flag/`). Opening it revealed two separate flags inside.
-- **Flag 8 - `/secret.txt`:** a small text file (14 bytes) containing a flag directly.
+- **Flag 8 - `/secret.txt`:** a small text file containing a flag directly.
 
 **Note:** `/index.html` also appeared in the scan, but it returned the same flag already found on the homepage - a useful reminder that a scan can resurface pages you've already seen, not just new ones.
 
@@ -112,5 +112,5 @@ All 8 flags found and submitted.
 | 3 | `/robots.txt` | Direct URL / `curl` |
 | 4 | `/index2.html` | Pattern guessing |
 | 5 | `/hide.html` | Gobuster |
-| 6–7 | `/flag` directory | Gobuster |
+| 6-7 | `/flag` directory | Gobuster |
 | 8 | `/secret.txt` | Gobuster |
